@@ -3,7 +3,8 @@
 local function maxByKey(a, b, key_fn, default_to_b)
     if default_to_b == nil then
         default_to_b = false
-    elseif key_fn(a) > key_fn(b) then
+
+    if key_fn(a) > key_fn(b) then
         return a
     elseif key_fn(b) > key_fn(a) then
         return b
